@@ -1,7 +1,7 @@
 defmodule Alloy.MixProject do
   use Mix.Project
 
-  @version "0.13.1"
+  @version "0.13.1-canary.1"
   @source_url "https://github.com/alloy-ex/alloy"
 
   def project do
