@@ -7,7 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
-## [0.13.1] - 2026-11-24
+## [0.13.1-canary.1] - 2026-11-27
+
+Canary Data's fork (canary-data-com/alloy) of 0.13.0, with two fixes sent upstream
+as alloy-ex/alloy#62 and #63.
 
 ### Fixed
 
@@ -15,6 +18,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   sources. A cited text block is now `%{type: "text", text: ..., citations: [...]}`
   with each citation as the API sent it, in `complete/3` and in `stream/4`
   (from `citations_delta` events). Citations are not sent back with the history.
+- Anthropic keeps the `caller` of a `server_tool_use` block and sends it back
+  with the history. Searches that `web_search_20260209` runs from code to
+  filter its results lost it, and the API then rejected the following request.
 
 ## [0.13.0] - 2026-10-14
 
